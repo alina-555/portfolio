@@ -11,8 +11,9 @@ const font = Sora({
 })
 
 export const metadata: Metadata = {
-  title: "WebDev Portfolio",
+  title: "Alina Grigoryan",
   description: "webdev portfolio with next js",
+  icons: "/favicon.ico",
 };
 
 export default function RootLayout({
